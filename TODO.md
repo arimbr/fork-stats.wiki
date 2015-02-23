@@ -1,1 +1,1 @@
-- [ ] Do mobile version
+- [x] Do mobile version
