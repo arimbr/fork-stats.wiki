@@ -1,1 +1,3 @@
-- [x] Do mobile version
+- [ ] Do mobile version
+- [ ] Refactor project structure (separate js files)
+- [ ] Include D3.js
