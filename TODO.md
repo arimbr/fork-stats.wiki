@@ -1,4 +1,4 @@
-- [ ] Optimize design for mobile version.
+- [x] Optimize design for mobile version.
 Means having the content centered: title, pagination. Also having the elements aligned: user input form, repo input form, and buttons. Making the pagination smaller, maybe showing only 3 page numbers and controls <<, <, >, >> instead of First, Next, Previous, Last
 - [x] Refactor project structure.
 Means having a services.js, controllers.js apart from app.js file
