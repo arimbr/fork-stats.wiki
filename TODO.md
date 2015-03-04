@@ -1,7 +1,7 @@
 - [ ] Display only first and last elements on the X-axis
 - [ ] Add tooltips to show info
 - [ ] Redraw graph on resize event
-- [ ] Refactor codes to scope.render
+- [x] Refactor codes to scope.render
 - [x] Optimize design for mobile version.
 Means having the content centered: title, pagination. Also having the elements aligned: user input form, repo input form, and buttons. Making the pagination smaller, maybe showing only 3 page numbers and controls <<, <, >, >> instead of First, Next, Previous, Last
 - [x] Refactor project structure.
